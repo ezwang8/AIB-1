@@ -1,0 +1,42 @@
+Check Directory
+pwd
+
+Change Directory
+cd ~/OneDrive/'College folder'/'AI Bootcamp'/AIB-1/'PS Test'
+
+Set Home Directory to pwd
+export HOME=$(pwd)
+
+Create folder
+mkdir my_new_folder
+
+Move to folder
+cd my_new_folder
+
+Checking what's inside the folder
+ls
+
+Create txt file in folder
+touch myfile.txt
+
+Add text into txt file (md works as well)
+echo "This is some sample text." > myfile.txt
+
+Reading the file
+cat myfile.txt
+
+Go back by 1 folder
+cd ..
+
+Copying a file from 1 folder to another
+cp /path/to/source/file /path/to/destination/
+
+Deleting a folder
+rm -rf /path/to/folder
+
+Renaming a folder
+mv old_folder new_folder
+
+
+
+
