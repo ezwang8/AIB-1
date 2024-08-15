@@ -1,1 +1,20 @@
+Clone a Github repository link 
+git clone https://github.com/username/repository.git
 
+Add text into md file (txt works as well)
+echo "This is some sample text." > myfile.md
+
+Checking the edits of the md file you just made
+git status
+
+Confirming the edits of the md file you've seen from git status (Ready to be committed)
+git add README.md
+
+Use git status again to check if the edits were made
+git status
+
+After you've used git add, git commit (you can also add a summary on what you've just done)
+git commit
+
+Sending the md changes you've made/confirmed into your Github account
+git push
