@@ -4,7 +4,10 @@ Clone a Github repository link
 git clone https://github.com/username/repository.git
 
 Add text into md file (txt works as well)
-echo "This is some sample text." > myfile.md
+echo "This is some sample text." > README.md
+
+Checking what you just wrote
+cat README.md
 
 Checking the edits of the md file you just made
 git status
@@ -15,6 +18,9 @@ git add README.md
 Use git status again to check if the edits were made
 git status
 
+Put your email address into github thingy
+git config --global user.email "ezwang8@gmail.com"
+
 After you've used git add, git commit (you can also add a summary on what you've just done)
 git commit
 
@@ -22,4 +28,38 @@ Sending the md changes you've made/confirmed into your Github account
 git push
 
 M-1.2.3 (skipping 1.2.2)
+
+Creating a new branch (You first need to clone repository then cd into it)
+git checkout -b new-branch
+
+Check if the new branch is made
+git branch
+
+Adding an "README" md file
+touch README.md
+
+Enter Your Commit Message:
+
+At the top of the file (above the lines that start with #), type your commit message.
+Save and Exit:
+If you're in vi or vim:
+Press i to enter insert mode and type your message.
+Press Esc to exit insert mode.
+Type :wq and press Enter to save and quit
+
+i esc i esc i esc i esc do this
+
+Putting the entire new branch into Github
+git push origin 'new-branch'
+
+Brings a copy of 'new-branch' from Github to your laptop
+git fetch --all (updates all remote-tracking branches from all remotes without affecting your working directory)
+git checkout new-branch (switches from your main branch into your 'new-branch'
+
+
+Switching back from 'new-branch' to your main branch
+git checkout main
+
+Delete 'new-branch'
+git branch -D new-branch
 
