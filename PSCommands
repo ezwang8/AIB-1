@@ -34,6 +34,10 @@ cp /path/to/source/file /path/to/destination/
 Deleting a folder
 rm -rf /path/to/folder
 
+or 
+
+rm -r folder_name
+
 Renaming a folder
 mv old_folder new_folder
 
