@@ -12,8 +12,11 @@ cat README.md
 Checking the edits of the md file you just made
 git status
 
-Confirming the edits of the md file you've seen from git status (Ready to be committed)
+Confirm you want to add/edit this file
 git add README.md
+
+Confirm you want to add this folder
+git add my_new_folder
 
 Use git status again to check if the edits were made
 git status
