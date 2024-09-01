@@ -2,7 +2,7 @@ Check Directory
 pwd
 
 Change Directory
-cd ~/OneDrive/'College folder'/'AI Bootcamp'/AIB-1/'PS Test'
+cd ~/OneDrive/'College folder'/'AI Bootcamp'/'PS Test'
 
 Set Home Directory to pwd
 export HOME=$(pwd)
