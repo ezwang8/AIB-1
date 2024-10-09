@@ -30,6 +30,10 @@ git commit
 Sending the md changes you've made/confirmed into your Github account
 git push
 
+This is for the development branch
+
+git push origin development
+
 M-1.2.3 (skipping 1.2.2)
 
 Creating a new branch (You first need to clone repository then cd into it)
