@@ -39,6 +39,9 @@ M-1.2.3 (skipping 1.2.2)
 Creating a new branch (You first need to clone repository then cd into it)
 git checkout -b new-branch
 
+Switching to another branch
+git switch branch-name
+
 Check if the new branch is made
 git branch
 
